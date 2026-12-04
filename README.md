@@ -184,6 +184,7 @@
 
 ## Python 
 
+- [stevenmburns/momwire](https://github.com/stevenmburns/momwire) - Pure-Python method-of-moments antenna simulator with C++ accelerators (pybind11).
 - [spectregrams/spectre](https://github.com/spectregrams/spectre) - An SDR-agnostic program for recording radio signals and spectrograms (waterfall displays).
 - [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biolog
 - [Ovid/paad](https://github.com/Ovid/paad) - The practices that made software work didn't stop working. They stopped keeping up. PAAD brings them back at AI speed.
