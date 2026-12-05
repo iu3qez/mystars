@@ -62,6 +62,7 @@
 - [isomer/ax25embed](https://github.com/isomer/ax25embed) - 
 - [fventuri/DFC-transceiver](https://github.com/fventuri/DFC-transceiver) - DFC transceiver
 - [ka6s/rp16a](https://github.com/ka6s/rp16a) - This is version 1.3 of the rp16a Red Pitaya Shield.  This is an enhancment over the rp_adapter in several ways.  The design adds 10db and 20db attenuation. It has interfaces for both Alex filtering an
+- [AshleyF/didahdit.com](https://github.com/AshleyF/didahdit.com) - Morse Code site
 - [afiskon/ayn-4b](https://github.com/afiskon/ayn-4b) - Portable QRP CW Transceiver
 - [afiskon/hbr-8b](https://github.com/afiskon/hbr-8b) - All HF bands QRP CW transceiver
 - [DG4SN/ATU-100-EXT-YAF](https://github.com/DG4SN/ATU-100-EXT-YAF) - This repository provides an alternative firmware for the ATU-100 EXT (7x7) antenna tuner. It uses the free available Microchip MPLAB X IDE.
@@ -119,7 +120,6 @@
 - [kabidey/100w-Amplifier](https://github.com/kabidey/100w-Amplifier) - 100 W HF amplifier 3 to 30mhz with LP cutoff at 30Mhz
 - [ealex/protection_BQ7790522PWR](https://github.com/ealex/protection_BQ7790522PWR) - 3-5 cell protection board based on BQ7790522PWR from TI
 - [m5evt/Firecrest](https://github.com/m5evt/Firecrest) - Portable, compact dual band CW transceiver
-- [AshleyF/didahdit.com](https://github.com/AshleyF/didahdit.com) - Morse Code site
 
 ## JavaScript 
 
