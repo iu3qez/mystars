@@ -226,6 +226,7 @@
 
 ## others 
 
+- [retoaccess1/RetoSwap-App](https://github.com/retoaccess1/RetoSwap-App) - Android app for RetoSwap / haveno-reto
 - [stevenmburns/momwire](https://github.com/stevenmburns/momwire) - Pure-Python method-of-moments antenna simulator with C++ accelerators (pybind11).
 - [nikivanov/mural](https://github.com/nikivanov/mural) - Mural - a low cost wall plotter
 - [thefatmoop/esp32s3-lr2021-adsb-receiver](https://github.com/thefatmoop/esp32s3-lr2021-adsb-receiver) - ESP32s3 LR2021 ADSB receiver — standalone 1090 MHz aircraft reception, offline maps, GNSS, OLED and TCP output on the W12 board.
