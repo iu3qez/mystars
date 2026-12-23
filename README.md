@@ -57,7 +57,6 @@
 - [aljazblatnik/Spectrum-analyzer](https://github.com/aljazblatnik/Spectrum-analyzer) - 
 - [Squalius-cephalus/silli41](https://github.com/Squalius-cephalus/silli41) - 41-key column staggered keyboard
 - [righthalfplane/SdrGlut](https://github.com/righthalfplane/SdrGlut) - SdrGlut is a simple software defined radio - using glut and glui for its interface
-- [dl1bz/deskhpsdr](https://github.com/dl1bz/deskhpsdr) - SDR App for OpenHPSDR protocol 1 & 2 (macOS, Linux and WINDOWS)
 - [isomer/ax25embed](https://github.com/isomer/ax25embed) - 
 - [fventuri/DFC-transceiver](https://github.com/fventuri/DFC-transceiver) - DFC transceiver
 - [ka6s/rp16a](https://github.com/ka6s/rp16a) - This is version 1.3 of the rp16a Red Pitaya Shield.  This is an enhancment over the rp_adapter in several ways.  The design adds 10db and 20db attenuation. It has interfaces for both Alex filtering an
@@ -155,6 +154,7 @@
 - [UMCU-7T-Coillab/EMI-probes](https://github.com/UMCU-7T-Coillab/EMI-probes) - Open PCB designs for EMI probes. H-field and E-field.
 - [WV-design/Trinity-toolhead](https://github.com/WV-design/Trinity-toolhead) - A single piece high performance toolhead option
 - [calithameridi/corevus](https://github.com/calithameridi/corevus) - High-flexibility, low-cost mechatronics controller for 3D printers
+- [dl1bz/deskhpsdr](https://github.com/dl1bz/deskhpsdr) - SDR App for OpenHPSDR protocol 1 & 2 (macOS, Linux and WINDOWS)
 - [F6ITU/Alexiares_Coax_Out](https://github.com/F6ITU/Alexiares_Coax_Out) - OpenHPSDR RX and TX rear panel crowbar (coax input and output, Alex retrofit)
 - [weaslus/Inconsistent_Extrusion_Diagnostics](https://github.com/weaslus/Inconsistent_Extrusion_Diagnostics) - 
 - [profdc9/SchottkyNoiseSource](https://github.com/profdc9/SchottkyNoiseSource) - A Schottky RF noise source based on the BAT17 diode
