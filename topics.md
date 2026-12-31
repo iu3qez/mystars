@@ -51,6 +51,7 @@
 - [sqlite](#sqlite)
 - [typescript](#typescript)
 - [vibe-coding](#vibe-coding)
+- [video-generation](#video-generation)
 - [web](#web)
 - [webapp](#webapp)
 - [zig](#zig)
@@ -408,6 +409,10 @@
 ## vibe-coding 
 
 - [zarazhangrui/frontend-slides](https://github.com/zarazhangrui/frontend-slides) - Create beautiful slides on the web using a coding agent's frontend skills
+
+## video-generation 
+
+- [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 
 ## web 
 
